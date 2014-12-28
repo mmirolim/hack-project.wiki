@@ -5,9 +5,9 @@ GET /items/:id  // get item by id
 ```
 ### Create/Update/Delete Item
 ```
-POST    /items     // create item
-PUT     /items/:id // update item by id
-DELETE  /items/:id // delete item by id
+POST    /items      // create item
+PUT     /items/:id  // update item by id
+DELETE  /items/:id  // delete item by id
 ```
 ### GET  Order
 ```
@@ -16,9 +16,9 @@ GET /orders/:id // get order by id
 ```
 ### Create/Update/Delete Order
 ```
-POST    /orders     // create order
-PUT     /orders/:id // update order
-DELETE  /orders/:id // delete order by id
+POST    /orders      // create order
+PUT     /orders/:id  // update order
+DELETE  /orders/:id  // delete order by id
 ```
 ### GET Table
 ```
@@ -27,9 +27,9 @@ GET /tables/:id  // get table by id
 ```
 ### Create/Update Table
 ```
-POST    /tables     // create table
-PUT     /tables/:id // update table
-DELETE  /tables/:id // delete table by id
+POST    /tables      // create table
+PUT     /tables/:id  // update table
+DELETE  /tables/:id  // delete table by id
 ```
 ### Get Staff
 ```
@@ -40,5 +40,5 @@ GET /staff/:id   // get staff by id
 ```
 POST    /staff      // create staff
 PUT     /staff/:id  // update staff by id
-DELETE  /staff/:id // delete staff by id
+DELETE  /staff/:id  // delete staff by id
 ```
