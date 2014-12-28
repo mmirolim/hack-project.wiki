@@ -25,7 +25,7 @@ DELETE  /orders/:id  // delete order by id
 GET /tables      // get all tables
 GET /tables/:id  // get table by id
 ```
-### Create/Update Table
+### Create/Update/Delete Table
 ```
 POST    /tables      // create table
 PUT     /tables/:id  // update table
@@ -36,7 +36,7 @@ DELETE  /tables/:id  // delete table by id
 GET /staff       // get all staff
 GET /staff/:id   // get staff by id
 ```
-### Create/Update Staff
+### Create/Update/Delete Staff
 ```
 POST    /staff      // create staff
 PUT     /staff/:id  // update staff by id
