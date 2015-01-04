@@ -22,9 +22,12 @@ DELETE  /categories/:id  // delete categories by id
 ```
 ### GET  Order
 ```
-GET /orders                // get all orders
-GET /orders/:id            // get order by id
-GET /orders/status/:status // get all orders with status
+GET /orders                      // get all orders
+GET /orders/:id                  // get order by id
+GET /orders/status/:status       // get all orders with status
+GET /orders/today                // get all orders for today
+GET /orders/today/status/:status // get all orders for today with status
+GET /orders/active/table/:alias  // get all active orders for table
 ```
 ### Create/Update/Delete Order
 ```
@@ -35,7 +38,7 @@ DELETE  /orders/:id  // delete order by id
 ### GET Table
 ```
 GET /tables               // get all tables
-GET /tables/:alias           // get table by alias
+GET /tables/:alias        // get table by alias
 GET /tables/id/:id        // get table by id
 ```
 ### Create/Update/Delete Table
