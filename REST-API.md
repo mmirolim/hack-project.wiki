@@ -16,7 +16,7 @@ GET /categories/:id  // get categories by id
 ```
 ### Create/Update/Delete categories
 ```
-POST    /items      // create categories
+POST    /categories      // create categories
 PUT     /categories/:id  // update categories by id
 DELETE  /categories/:id  // delete categories by id
 ```
@@ -34,8 +34,8 @@ DELETE  /orders/:id  // delete order by id
 ```
 ### GET Table
 ```
-GET /tables      // get all tables
-GET /tables/:id  // get table by id
+GET /tables               // get all tables
+GET /tables/:id           // get table by id
 ```
 ### Create/Update/Delete Table
 ```
@@ -54,4 +54,16 @@ GET /staff/identity/:identity // get
 POST    /staff      // create staff
 PUT     /staff/:id  // update staff by id
 DELETE  /staff/:id  // delete staff by id
+```
+### Get Notifications
+```
+GET /notifications                    // get all notifications
+GET /notifications/:id                // get notification by id
+GET /notifications/table/:alias       // get all notifications for table 
+```
+### Create/Update/Delete Staff
+```
+POST    /notifications      // create notifications
+PUT     /notifications/:id  // update notifications by id
+DELETE  /notifications/:id  // delete notifications by id
 ```
