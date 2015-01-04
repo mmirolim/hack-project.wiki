@@ -9,10 +9,22 @@ POST    /items      // create item
 PUT     /items/:id  // update item by id
 DELETE  /items/:id  // delete item by id
 ```
+### GET Category
+```
+GET /categories      // get all categories
+GET /categories/:id  // get categories by id
+```
+### Create/Update/Delete categories
+```
+POST    /items      // create categories
+PUT     /categories/:id  // update categories by id
+DELETE  /categories/:id  // delete categories by id
+```
 ### GET  Order
 ```
-GET /orders     // get all orders
-GET /orders/:id // get order by id
+GET /orders                // get all orders
+GET /orders/:id            // get order by id
+GET /orders/status/:status // get all orders with status
 ```
 ### Create/Update/Delete Order
 ```
@@ -33,8 +45,9 @@ DELETE  /tables/:id  // delete table by id
 ```
 ### Get Staff
 ```
-GET /staff       // get all staff
-GET /staff/:id   // get staff by id
+GET /staff                    // get all staff
+GET /staff/:id                // get staff by id
+GET /staff/identity/:identity // get 
 ```
 ### Create/Update/Delete Staff
 ```
