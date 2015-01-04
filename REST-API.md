@@ -35,7 +35,8 @@ DELETE  /orders/:id  // delete order by id
 ### GET Table
 ```
 GET /tables               // get all tables
-GET /tables/:id           // get table by id
+GET /tables/:alias           // get table by alias
+GET /tables/id/:id        // get table by id
 ```
 ### Create/Update/Delete Table
 ```
@@ -47,7 +48,8 @@ DELETE  /tables/:id  // delete table by id
 ```
 GET /staff                    // get all staff
 GET /staff/:id                // get staff by id
-GET /staff/identity/:identity // get 
+GET /staff/identity/:identity // get staff by identity
+GET /staff/table/:alias          // get staff by table alias
 ```
 ### Create/Update/Delete Staff
 ```
@@ -61,7 +63,7 @@ GET /notifications                    // get all notifications
 GET /notifications/:id                // get notification by id
 GET /notifications/table/:alias       // get all notifications for table 
 ```
-### Create/Update/Delete Staff
+### Create/Update/Delete notifications
 ```
 POST    /notifications      // create notifications
 PUT     /notifications/:id  // update notifications by id
